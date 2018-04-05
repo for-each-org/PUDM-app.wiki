@@ -5,3 +5,6 @@ These are just meant to show basic functionality. The colors/styling will be cha
 
 # Previous Notifications List
 ![Previous Notifications List Mockup](https://user-images.githubusercontent.com/14015552/36938199-3cd3aba4-1eec-11e8-8fa4-d4312bc36bd5.png)
+
+# Notifications
+![Notifications](https://user-images.githubusercontent.com/14015552/36938199-3cd3aba4-1eec-11e8-8fa4-d4312bc36bd5.png)
